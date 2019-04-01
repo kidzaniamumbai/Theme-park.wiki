@@ -1,0 +1,15 @@
+Kids simply love to go to adventure place. They love to explore different kinds of adventures they get to  do in adventure place. Adventure place is something that is filled of excitement and thrill; this is what  makes the kids get attracted to an [adventure place](https://mumbai.kidzania.com/en-in/activities). Obviously we adults also love to experience  adventures at times but if you are planning to visit an adventure place with kids, always take note of few  things in mind.
+
+Check Safety Measures- if you are bringing your most precious belongings that is your kids with you  to an adventure place, then checking out for all the safety measures available for your child’s safety  is a good idea. Ensure all the rides and adventures are absolutely safe.
+
+Have complete know-how- Just check the reviews and updates about the adventure place online to  have a better idea what you are going to experience there. Go through the website of the adventure  place to get the complete idea of what all rides and adventures are available and what all you need  to carry with you to ensure hassle free full enjoyment. If there are activities that are kids oriented  like kids fashion show, role play or singing competition, you can make them aware and brief them  about what all they are going to experience.
+
+Check if the adventure place has appropriate food and beverage facility – if you are bringing your  kids along, it is always a good idea to check whether the adventure place you are going to visit has a  good enough food and beverage facility or if it is allowed to bring home made food or snacks items  in the adventure place.
+
+Dress appropriately- when going to an adventure place, get you and your kids dressed in a cozy and  comfortable outfit rather than choosing any lacy, frilly or uncomfortable dress.
+
+Carry a First Aid Kit with you- beside all safety measures, you must keep a first aid kit with you. After  all, it is an adventure place for which the kids can go crazy and might get hurt. Usually, all [adventure park](https://mumbai.kidzania.com/en-in/activities) facilitate with first aid assistance but keeping a first aid kit is safer and better option.
+
+Stay hydrated and avoid sun exposure for long duration in summers- If you are visiting the  adventure place in summer time, make sure all the members along with you are drinking lot of  water to stay hydrated. Also, if the adventure place is completely or partially outdoor, avoid  exposure to sun for long time.
+
+These are few of the simple but significant tips that you must remember specially if you are going to an  adventure place with your family or with only kids. Keep a note of all the points mentioned above to  have a great time at adventure place with your family and have utmost fun. Planning for safe trip is the  planning of most happening and exciting trip.
